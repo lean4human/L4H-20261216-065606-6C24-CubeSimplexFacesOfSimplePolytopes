@@ -9,5 +9,38 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065606-6C24-CubeSimplexFacesOfSimplePolytopes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0e33c9501e2e2b3d0d2ecc89c17cca4431eadaf4007d86ea49a7c61ef5d92b95",
+      "source": {
+        "revision": "496813dbcd5caed8fb55ee8b87a705b4dfe4888c",
+        "path": "README.md",
+        "sha256": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a",
+        "authors": [
+          "Gil Kalai",
+          "Jesús A. De Loera",
+          "Ethan X. Fang",
+          "Shengtao Guo",
+          "Junwei Lu",
+          "Hailun Zheng"
+        ],
+        "locator": "Open Problem Garden, node 778, discussion 2, simple variant",
+        "prior_credit": "The Garden called Kalai’s simple case open in 2008. De Loera, Fang, Guo, Lu and Zheng give a proof in their 2026 preprint for dimensions of the requested face at least three. Table 1 covers the smaller cases."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, all sufficiently high-dimensional simple convex polytopes have a $k$-face that is a simplex or combinatorially a cube.",
+          "title": "Cube or simplex faces of simple polytopes",
+          "value": "Formalization would check the equal-parameter consequence of the new two-parameter theorem."
+        },
+        "zh": {
+          "statement": "每个正整数 $k$ 都有相应的维数阈值。维数达到阈值的简单凸多胞体都有一个 $k$ 维面是单形或组合等价于立方体。",
+          "title": "简单多胞体中的立方体面或单形面",
+          "value": "形式化将核验新双参数定理在两个参数相等时的结论。"
+        }
+      }
+    }
+  }
 }
