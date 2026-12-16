@@ -1,0 +1,92 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple polytopes",
+      "id": "simple",
+      "lean_fragment": "simple778 S →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "simple polytopes",
+      "id": "incidence",
+      "lean_fragment": "incident778 S V (d-1) = d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "either a simplex or is combinatorially isomorphic",
+      "id": "choice",
+      "lean_fragment": "f778 T 0 = k + 1 ∨ same778 T (cube778 k)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-496813dbcd5caed8fb55ee8b87a705b4dfe4888c",
+  "reading": {
+    "en": {
+      "contribution": "Formalization would check the equal-parameter consequence of the new two-parameter theorem.",
+      "credit": "The Garden called Kalai’s simple case open in 2008. De Loera, Fang, Guo, Lu and Zheng give a proof in their 2026 preprint for dimensions of the requested face at least three. Table 1 covers the smaller cases.",
+      "motivation": "What does a fixed number of incident facets per vertex force?",
+      "statement": "For each positive integer $k$, all sufficiently high-dimensional simple convex polytopes have a $k$-face that is a simplex or combinatorially a cube.",
+      "title": "Cube or simplex faces of simple polytopes"
+    },
+    "zh": {
+      "contribution": "形式化将核验新双参数定理在两个参数相等时的结论。",
+      "credit": "2008 年题库将 Kalai 的简单情形列为开放。De Loera、Fang、Guo、Lu 和 Zheng 在 2026 年预印本中给出所求面维数至少三时的证明，表一列出较低维情形。",
+      "motivation": "每个顶点关联的余维一面数固定时，会迫使哪些组合型出现？",
+      "statement": "每个正整数 $k$ 都有相应的维数阈值。维数达到阈值的简单凸多胞体都有一个 $k$ 维面是单形或组合等价于立方体。",
+      "title": "简单多胞体中的立方体面或单形面"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065606-6C24-CubeSimplexFacesOfSimplePolytopes",
+  "review_scope": {
+    "boundary_cases": "For one take an edge. For two use the threshold five.",
+    "correspondence": {
+      "conclusion": "At least one of the two types occurs.",
+      "correspondence": "Set the simplex and cube dimensions equal. For positive d a vertex trace is comparable with a facet trace exactly when contained in it.",
+      "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. Distinct supporting traces count incidence. The cube is the hull of binary vectors.",
+      "hypotheses": "A zero-face must lie on d facets.",
+      "reviewer": "site-review-Sr5r9hAM_2YyRFzdMdpWChQ8Ufwqh-Wa9No6sldTlMc",
+      "scope": "The source form reflects the 2008 edition. The registration records the later proof.",
+      "source_statement": "For each positive integer $k$, all sufficiently high-dimensional simple convex polytopes have a $k$-face that is a simplex or combinatorially a cube."
+    },
+    "dependencies": "Theorem A, Corollary 2.9 and Table 1 supply the written result.",
+    "domains": "Simple convex polytopes of arbitrary dimension.",
+    "nonvacuity": "Cubes are simple in every positive dimension.",
+    "preparer": "site-publication-496813dbcd5caed8fb55ee8b87a705b4dfe4888c",
+    "reviewer": "site-review-Sr5r9hAM_2YyRFzdMdpWChQ8Ufwqh-Wa9No6sldTlMc",
+    "source_sha256": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a",
+    "target_digest": "0e33c9501e2e2b3d0d2ecc89c17cca4431eadaf4007d86ea49a7c61ef5d92b95"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Gil Kalai",
+      "Jesús A. De Loera",
+      "Ethan X. Fang",
+      "Shengtao Guo",
+      "Junwei Lu",
+      "Hailun Zheng"
+    ],
+    "locator": "Open Problem Garden, node 778, discussion 2, simple variant",
+    "path": "README.md",
+    "prior_credit": "The Garden called Kalai’s simple case open in 2008. De Loera, Fang, Guo, Lu and Zheng give a proof in their 2026 preprint for dimensions of the requested face at least three. Table 1 covers the smaller cases.",
+    "revision": "496813dbcd5caed8fb55ee8b87a705b4dfe4888c",
+    "sha256": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a"
+  },
+  "source_digest": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a",
+  "sources": {
+    "README.md": {
+      "sha256": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Pi\nimport Mathlib.Order.Hom.Basic\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Finset.Powerset\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.LinearAlgebra.Dimension.Finrank\n\nabbrev Pt778 (d : ℕ) := Fin d → ℝ\n\nnoncomputable def dim778 {d : ℕ} (S : Finset (Pt778 d)) : ℕ :=\n  Module.finrank ℝ (vectorSpan ℝ (S : Set (Pt778 d)))\n\ndef supporting778 {d : ℕ} (S T : Finset (Pt778 d)) : Prop :=\n  T.Nonempty ∧ ∃ L : Pt778 d →ₗ[ℝ] ℝ, ∃ a : ℝ,\n    (∀ x ∈ S, L x ≤ a) ∧ ∀ x ∈ S, (x ∈ T ↔ L x = a)\n\nnoncomputable def faces778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) :\n    Finset (Finset (Pt778 d)) := by\n  classical\n  exact S.powerset.filter fun T => supporting778 S T ∧ dim778 T = k\n\nnoncomputable def f778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) : ℕ :=\n  (faces778 S k).card\n\nabbrev Lattice778 {d : ℕ} (S : Finset (Pt778 d)) :=\n  {T : Finset (Pt778 d) // T ⊆ S ∧ (T = ∅ ∨ supporting778 S T)}\n\ndef same778 {d e : ℕ} (S : Finset (Pt778 d)) (T : Finset (Pt778 e)) : Prop :=\n  Nonempty (Lattice778 S ≃o Lattice778 T)\n\nnoncomputable def cube778 (k : ℕ) : Finset (Pt778 k) := by\n  classical\n  exact (Finset.univ : Finset (Fin k → Bool)).image fun b i => if b i then 1 else 0\n\nnoncomputable def incident778 {d : ℕ} (S T : Finset (Pt778 d)) (k : ℕ) : ℕ := by\n  classical\n  exact ((faces778 S k).filter fun U => U ⊆ T ∨ T ⊆ U).card\n\ndef simple778 {d : ℕ} (S : Finset (Pt778 d)) : Prop :=\n  ∀ V ∈ faces778 S 0, incident778 S V (d-1) = d\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 1 ≤ k → ∃ D : ℕ, ∀ d : ℕ, D ≤ d →\n    ∀ S : Finset (Pt778 d), S.Nonempty → dim778 S = d → simple778 S →\n      ∃ T ∈ faces778 S k, f778 T 0 = k + 1 ∨ same778 T (cube778 k)",
+    "state": "preparing",
+    "target_digest": "0e33c9501e2e2b3d0d2ecc89c17cca4431eadaf4007d86ea49a7c61ef5d92b95"
+  },
+  "target_id": "proposition"
+}

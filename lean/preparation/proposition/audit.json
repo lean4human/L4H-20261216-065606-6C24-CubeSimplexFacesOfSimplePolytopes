@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The separate low-dimensional cases matter because the general cited estimate assumes both face dimensions at least three.",
+      "clause": "simple",
+      "conclusion": "The simple condition tests the number of incident facets at every vertex in the full ambient dimension. Theorem A and Corollary 2.9 of De Loera and coauthors settle the diagonal for simple polytopes in face dimension at least three. Their table gives the case of dimension two and every edge handles dimension one.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The simple condition tests the number of incident facets at every vertex in the full ambient dimension.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Theorem A and Corollary 2.9 of De Loera and coauthors settle the diagonal for simple polytopes in face dimension at least three. Their table gives the case of dimension two and every edge handles dimension one.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The simple condition tests the number of incident facets at every vertex in the full ambient dimension.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The separate low-dimensional cases matter because the general cited estimate assumes both face dimensions at least three.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The simple condition tests the number of incident facets at every vertex in the full ambient dimension.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The separate low-dimensional cases matter because the general cited estimate assumes both face dimensions at least three.",
+      "clause": "incidence",
+      "conclusion": "Containment of the exposed generating subsets computes the relevant vertex to facet incidence. Theorem A and Corollary 2.9 of De Loera and coauthors settle the diagonal for simple polytopes in face dimension at least three. Their table gives the case of dimension two and every edge handles dimension one.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. Containment of the exposed generating subsets computes the relevant vertex to facet incidence.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Theorem A and Corollary 2.9 of De Loera and coauthors settle the diagonal for simple polytopes in face dimension at least three. Their table gives the case of dimension two and every edge handles dimension one.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. Containment of the exposed generating subsets computes the relevant vertex to facet incidence.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The separate low-dimensional cases matter because the general cited estimate assumes both face dimensions at least three.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. Containment of the exposed generating subsets computes the relevant vertex to facet incidence.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The separate low-dimensional cases matter because the general cited estimate assumes both face dimensions at least three.",
+      "clause": "choice",
+      "conclusion": "A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube. Theorem A and Corollary 2.9 of De Loera and coauthors settle the diagonal for simple polytopes in face dimension at least three. Their table gives the case of dimension two and every edge handles dimension one.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Theorem A and Corollary 2.9 of De Loera and coauthors settle the diagonal for simple polytopes in face dimension at least three. Their table gives the case of dimension two and every edge handles dimension one.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The separate low-dimensional cases matter because the general cited estimate assumes both face dimensions at least three.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bfd9288cb17535c5c128e2d3948c0e0afbfb92c574b2d1a940b37a8e30221509",
+  "repository": "lean4human/L4H-20261216-065606-6C24-CubeSimplexFacesOfSimplePolytopes",
+  "reviewer_operation": "site-review-Sr5r9hAM_2YyRFzdMdpWChQ8Ufwqh-Wa9No6sldTlMc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Theorem A and Corollary 2.9 of De Loera and coauthors settle the diagonal for simple polytopes in face dimension at least three. Their table gives the case of dimension two and every edge handles dimension one. The Lean target covers the assigned passage with its dimensional and combinatorial scope accounted for.",
+  "source_digest": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a",
+  "target_id": "proposition"
+}
