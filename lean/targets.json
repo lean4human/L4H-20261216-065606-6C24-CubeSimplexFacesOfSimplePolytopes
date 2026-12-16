@@ -12,23 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0e33c9501e2e2b3d0d2ecc89c17cca4431eadaf4007d86ea49a7c61ef5d92b95",
-      "source": {
-        "revision": "496813dbcd5caed8fb55ee8b87a705b4dfe4888c",
-        "path": "README.md",
-        "sha256": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a",
-        "authors": [
-          "Gil Kalai",
-          "Jesús A. De Loera",
-          "Ethan X. Fang",
-          "Shengtao Guo",
-          "Junwei Lu",
-          "Hailun Zheng"
-        ],
-        "locator": "Open Problem Garden, node 778, discussion 2, simple variant",
-        "prior_credit": "The Garden called Kalai’s simple case open in 2008. De Loera, Fang, Guo, Lu and Zheng give a proof in their 2026 preprint for dimensions of the requested face at least three. Table 1 covers the smaller cases."
-      },
       "reading": {
         "en": {
           "statement": "For each positive integer $k$, all sufficiently high-dimensional simple convex polytopes have a $k$-face that is a simplex or combinatorially a cube.",
@@ -40,7 +23,48 @@
           "title": "简单多胞体中的立方体面或单形面",
           "value": "形式化将核验新双参数定理在两个参数相等时的结论。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For one take an edge. For two use the threshold five.",
+        "correspondence": {
+          "conclusion": "At least one of the two types occurs.",
+          "correspondence": "Set the simplex and cube dimensions equal. For positive d a vertex trace is comparable with a facet trace exactly when contained in it.",
+          "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. Distinct supporting traces count incidence. The cube is the hull of binary vectors.",
+          "hypotheses": "A zero-face must lie on d facets.",
+          "reviewer": "site-review-Sr5r9hAM_2YyRFzdMdpWChQ8Ufwqh-Wa9No6sldTlMc",
+          "scope": "The source form reflects the 2008 edition. The registration records the later proof.",
+          "source_statement": "For each positive integer $k$, all sufficiently high-dimensional simple convex polytopes have a $k$-face that is a simplex or combinatorially a cube."
+        },
+        "dependencies": "Theorem A, Corollary 2.9 and Table 1 supply the written result.",
+        "domains": "Simple convex polytopes of arbitrary dimension.",
+        "evidence": {
+          "audit_sha256": "c9891a6e588c4e4b9ef107df37246aea53cafa9b2462629058ee71fc85efa964",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bfd9288cb17535c5c128e2d3948c0e0afbfb92c574b2d1a940b37a8e30221509"
+        },
+        "nonvacuity": "Cubes are simple in every positive dimension.",
+        "preparer": "site-publication-496813dbcd5caed8fb55ee8b87a705b4dfe4888c",
+        "reviewer": "site-review-Sr5r9hAM_2YyRFzdMdpWChQ8Ufwqh-Wa9No6sldTlMc",
+        "source_sha256": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a",
+        "target_digest": "0e33c9501e2e2b3d0d2ecc89c17cca4431eadaf4007d86ea49a7c61ef5d92b95"
+      },
+      "source": {
+        "authors": [
+          "Gil Kalai",
+          "Jesús A. De Loera",
+          "Ethan X. Fang",
+          "Shengtao Guo",
+          "Junwei Lu",
+          "Hailun Zheng"
+        ],
+        "locator": "Open Problem Garden, node 778, discussion 2, simple variant",
+        "path": "README.md",
+        "prior_credit": "The Garden called Kalai’s simple case open in 2008. De Loera, Fang, Guo, Lu and Zheng give a proof in their 2026 preprint for dimensions of the requested face at least three. Table 1 covers the smaller cases.",
+        "revision": "496813dbcd5caed8fb55ee8b87a705b4dfe4888c",
+        "sha256": "327bece2ae529f3310ce518955c98e9fbfa39971eaed7912b3726f5f46203d5a"
+      },
+      "state": "ready",
+      "target_digest": "0e33c9501e2e2b3d0d2ecc89c17cca4431eadaf4007d86ea49a7c61ef5d92b95"
     }
   }
 }
